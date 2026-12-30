@@ -1,0 +1,6 @@
+Origin: ReltenOS
+Label: ReltenOS
+Codename: spring
+Architectures: amd64
+Components: main
+SignWith: FC9429AAD0A2521EDBF2DA73591673D4676F6191

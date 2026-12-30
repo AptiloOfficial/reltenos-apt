@@ -1,0 +1,13 @@
+Package: reltenos-archive-keyring
+Version: 1.0
+Architecture: all
+Maintainer: AptiloOfficial <AptiloOfficial@users.noreply.github.com>
+Priority: optional
+Section: misc
+Filename: pool/main/r/reltenos-archive-keyring/reltenos-archive-keyring_1.0_all.deb
+Size: 2172
+SHA256: 1846bae797f71ba75597996c05218463d78baa370870b46367c754f4bd7cabfd
+SHA1: d97675e664afdbf85d206f22eeffa37767094d8d
+MD5sum: 1f72c25397ddb50ad7ff23e57d171803
+Description: ReltenOS APT repository key and source
+
