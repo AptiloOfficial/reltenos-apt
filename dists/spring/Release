@@ -1,18 +1,18 @@
 Origin: ReltenOS
 Label: ReltenOS
 Codename: spring
-Date: Wed, 30 Dec 2026 07:36:16 UTC
+Date: Wed, 30 Dec 2026 11:40:26 UTC
 Architectures: amd64
 Components: main
 MD5Sum:
- 1d2c90ab8690ab9ed17c604b5b92c908 476 main/binary-amd64/Packages
- 8612f53db7bc321608ca65bd957ad3f1 341 main/binary-amd64/Packages.gz
+ cf8c087a086868cdeb3f571184414b7b 4425 main/binary-amd64/Packages
+ 504549c8fc4003d9abc1d497eecdf142 1541 main/binary-amd64/Packages.gz
  c7799932d7301fec83e364dfa3b26f76 69 main/binary-amd64/Release
 SHA1:
- 3ddb3535316fe0b4e820d859e94ffdb059ac3430 476 main/binary-amd64/Packages
- f9a8f68251ba5fad473e176afa2905df0fef6809 341 main/binary-amd64/Packages.gz
+ f6a9bc8cc3ab565588856b1e52923ff68bead642 4425 main/binary-amd64/Packages
+ 6fcfeae69b01ec1334c0e9f2b0719ec7b293cba2 1541 main/binary-amd64/Packages.gz
  0ccb630e430ed5af75771f77c2165f188b998ff7 69 main/binary-amd64/Release
 SHA256:
- 46026b6b3bb2178ce793909e1f7a74fe67dc95cbe5d2cd65a97aab9ac98bc57d 476 main/binary-amd64/Packages
- ad7ea6341fa858dac3b5a791ba6152894c46a067c394c2b9a7f4f9a6f0db68ea 341 main/binary-amd64/Packages.gz
+ 03d8fb9f5bbadb01f461f21230a4e0f655feb1e6eb604edce3e3108f0d910bdb 4425 main/binary-amd64/Packages
+ 6c7a8ff371626fd147f653041d92345f73404580ed17ddfce46904916e5f7081 1541 main/binary-amd64/Packages.gz
  3342ecc1f1b72e586ef296ae887aa369fbc99554f99f996e44d57c171f4514bd 69 main/binary-amd64/Release

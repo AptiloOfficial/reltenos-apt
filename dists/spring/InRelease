@@ -4,34 +4,34 @@ Hash: SHA512
 Origin: ReltenOS
 Label: ReltenOS
 Codename: spring
-Date: Wed, 30 Dec 2026 07:36:16 UTC
+Date: Wed, 30 Dec 2026 11:40:26 UTC
 Architectures: amd64
 Components: main
 MD5Sum:
- 1d2c90ab8690ab9ed17c604b5b92c908 476 main/binary-amd64/Packages
- 8612f53db7bc321608ca65bd957ad3f1 341 main/binary-amd64/Packages.gz
+ cf8c087a086868cdeb3f571184414b7b 4425 main/binary-amd64/Packages
+ 504549c8fc4003d9abc1d497eecdf142 1541 main/binary-amd64/Packages.gz
  c7799932d7301fec83e364dfa3b26f76 69 main/binary-amd64/Release
 SHA1:
- 3ddb3535316fe0b4e820d859e94ffdb059ac3430 476 main/binary-amd64/Packages
- f9a8f68251ba5fad473e176afa2905df0fef6809 341 main/binary-amd64/Packages.gz
+ f6a9bc8cc3ab565588856b1e52923ff68bead642 4425 main/binary-amd64/Packages
+ 6fcfeae69b01ec1334c0e9f2b0719ec7b293cba2 1541 main/binary-amd64/Packages.gz
  0ccb630e430ed5af75771f77c2165f188b998ff7 69 main/binary-amd64/Release
 SHA256:
- 46026b6b3bb2178ce793909e1f7a74fe67dc95cbe5d2cd65a97aab9ac98bc57d 476 main/binary-amd64/Packages
- ad7ea6341fa858dac3b5a791ba6152894c46a067c394c2b9a7f4f9a6f0db68ea 341 main/binary-amd64/Packages.gz
+ 03d8fb9f5bbadb01f461f21230a4e0f655feb1e6eb604edce3e3108f0d910bdb 4425 main/binary-amd64/Packages
+ 6c7a8ff371626fd147f653041d92345f73404580ed17ddfce46904916e5f7081 1541 main/binary-amd64/Packages.gz
  3342ecc1f1b72e586ef296ae887aa369fbc99554f99f996e44d57c171f4514bd 69 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE/JQpqtCiUh7b8tpzWRZz1GdvYZEFAms0tHcACgkQWRZz1Gdv
-YZFdZQ/9Hu9StKQoG7J1cGdxo+E/l2Y7mhfsBvdl1su0TOtdSfkq7Zv6bfpwANbB
-6JCDfMln4HSg16vx+csu88IOM2QqUiCh3YAK3UXZwcqshuoVKi2KjwDKsJ3QREcR
-LEpzJrUO64EzpzzHdndzqVCVkZHvctvIZab7ofzsx0atzXJdhzdFWojhRAXWgGcb
-gPVVl9aw0jzJhSa6lhdQaQ4aIr1okCKShdnFV+v9Si+DJ9kJYZVhwHVtsGMophUB
-4esxa6MogzgMPjmFxcehRI40Hos1bw2+3/jjmvmsJAfdmcs+QuTuvlvgjQa2hWoI
-D0Numd5qIq7nNt/IQYggwlB1VQCuChF20AYBO3s3zWt8nrtrMBKXhHBxrQbmCcCE
-5JZ4Zu/csd7copnekBtnI2oh8Di7E9LtqVeLBMWVTWRYtQuK5pcvzyq2peLuY8k5
-eDho2QonDK0f6/U1bb7M3648dtJt7oJHZIsluwR19DTI6JXC0hv9M+TFXFsCpm74
-TNCxycheXcnoFVxL8sFu4a1g3gD3pWpOpGvofC1f0tSXe48yYim+d6XZdvTn9m1I
-qUufrufu4gQxw8xT0T6FlZAfwxCAxpFcV5UaKDKiMT1jH2hcA1DfbvPC9NuWeKJD
-1kJumUV0IN6BBDmgiOXmTXQSCCGFtwhQ71uhugAf+GNqZFZpPVk=
-=Bb4C
+iQIzBAEBCgAdFiEE/JQpqtCiUh7b8tpzWRZz1GdvYZEFAms07a0ACgkQWRZz1Gdv
+YZG7gBAAi3wJonc43aoTXaTgHT1Pe8mSDKhPIMzNVC7O5kULCUlQ059icqd67pUV
+sBYnxhrRtlDQWxYGzTSKrQvdlhK7aI0wCE/rPs7aDP0YaClvOAF/xgcEcjCOGKy9
+wyfSDulWnLm1La7A1zyPOp2kOKCV8eAfQCbb4r83rnWRw/45KTYwo8LKpnpPLd1W
+JvDxRnuKVXJjI6aj8Nv5rTR9C0QZyK1KbOxPnwgQxva07hsuLYDlIH+IWbJ6Wyj2
+e6nPvUZTxyB+pVP0N0P/iINa5dXUI1F7XWBOy/yMjjTekrDRKM7qv/B/gKirKaEW
+A8mI9KDS2Y7keUxOQazrfZM3k3B8eS7T9sPFRk+sBk6LFii8/ze+2oebM8KFS5KY
+Yyn2STeWF8bDjrv5niP/EaMovskg59rsFFkgppUI9NClTpjkBFTnh9xLgGg2fsCJ
+wf+uMmXmdOIQMpCWO9W9FlQMxzC7ZVWlnHaUJT2rRyYzWQuMQCgRqNlzGEZlTD4o
+pTy6BZQXEEyFSCqejrX01JQC8TUB9NNpg8H+9gA/ewuOIO50wTZXTA0LNio5GJmg
+0WxszgXIW6GLojNycecFrrY8JOL7m9Luqoxtwc+DrWlLtO2D/WHMNcUvrbB/9Jxk
+4+oMVOLQTsNikpgJekvHHplmJVaRk2XLdo2rGeOiPNd4xH2hUgA=
+=+29o
 -----END PGP SIGNATURE-----
